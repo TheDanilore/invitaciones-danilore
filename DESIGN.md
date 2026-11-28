@@ -16,6 +16,7 @@ colors:
   ivory-ink: "#f9f4ec"
   ivory-muted: "#d3c8be"
   border-warm: "#e5dcd0"
+  border-control: "#8b7e74"
   wa-green: "#1d6c52"
 typography:
   display:
@@ -52,6 +53,8 @@ rounded:
   sm: "4px"
   md: "10px"
   lg: "14px"
+  phone: "36px"
+  phone-inner: "28px"
   pill: "999px"
 spacing:
   xs: "8px"
@@ -64,19 +67,13 @@ components:
     backgroundColor: "{colors.terracotta}"
     textColor: "#ffffff"
     rounded: "{rounded.sm}"
-    padding: "0 24px"
-    height: "46px"
-  button-espresso:
-    backgroundColor: "{colors.espresso}"
-    textColor: "{colors.ivory-ink}"
-    rounded: "{rounded.sm}"
-    padding: "0 24px"
+    padding: "0 22px"
     height: "46px"
   button-outline-espresso:
     backgroundColor: "transparent"
     textColor: "{colors.espresso}"
     rounded: "{rounded.sm}"
-    padding: "0 24px"
+    padding: "0 22px"
     height: "46px"
   event-card:
     backgroundColor: "{colors.ivory-card}"
@@ -121,7 +118,7 @@ En lugar de abrumar al comprador desde el primer segundo con tablas administrati
 
 ### Neutral
 - **Marfil, Blanco Cálido, Arena y Rubor** (`ivory`, `ivory-card`, `sand`, `blush`): Fondos principales, tarjetas limpias y bandas alternadas.
-- **Tintas Neutras Cálidas** (`ink-muted`, `ivory-ink`, `ivory-muted`, `border-warm`): Textos secundarios y divisores sutiles de 1px con contraste AA verificado.
+- **Neutrales cálidos y bordes de control** (`ink-muted`, `ivory-ink`, `ivory-muted`, `border-warm`, `border-control`): Textos secundarios AA/AAA y bordes de botones/pestañas `#8b7e74` con contraste `>= 3:1` (WCAG 1.4.11).
 
 ### Named Rules
 **The Luminous Canvas Rule.** El primer pantallazo, el catálogo de celebraciones, la vitrina real y los planes de precio viven sobre marfil y blanco cálido; los fondos espresso oscuros se reservan únicamente para contraste puntual.
