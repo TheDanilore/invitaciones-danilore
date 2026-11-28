@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T12:52:00-05:00",
+  "title": "Design System: Danilore Invitaciones",
+  "extensions": {
+    "colorMeta": {
+      "terracotta": {
+        "role": "primary",
+        "displayName": "Terracota Editorial",
+        "canonical": "oklch(53% 0.13 38)",
+        "tonalRamp": ["#2e130b", "#4c2114", "#6e311e", "#8b4128", "#a65236", "#c47458", "#e2ad99", "#f8ebe6"]
+      },
+      "espresso": {
+        "role": "secondary",
+        "displayName": "Espresso Profundo",
+        "canonical": "oklch(24% 0.02 45)",
+        "tonalRamp": ["#110c0a", "#1a120f", "#241b17", "#362923", "#4c3c35", "#76655d", "#b5a7a0", "#ede7e3"]
+      },
+      "gold-light": {
+        "role": "secondary",
+        "displayName": "Oro Champán",
+        "canonical": "oklch(81% 0.09 85)",
+        "tonalRamp": ["#2d220b", "#4d3a13", "#6e521b", "#8b6520", "#b88e3a", "#dfc07b", "#eedaa8", "#fbf4e1"]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Marfil Luminoso",
+        "canonical": "oklch(97% 0.008 82)",
+        "tonalRamp": ["#2b2721", "#4a4339", "#6d6456", "#968b7a", "#c4b9a8", "#e5dcd0", "#f2ece3", "#faf7f2"]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Arena Cálida",
+        "canonical": "oklch(94% 0.015 80)",
+        "tonalRamp": ["#2b2721", "#4a4339", "#6d6456", "#968b7a", "#c4b9a8", "#e5dcd0", "#f2ece3", "#faf7f2"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Editorial Display Serif", "purpose": "Titular principal del hero y citas editoriales." },
+      "headline": { "displayName": "Section Serif", "purpose": "Encabezados de sección en eventos, demo, funciones, planes y cierre." },
+      "title": { "displayName": "Card Serif", "purpose": "Nombres de categorías, funciones, pasos y paquetes." },
+      "body": { "displayName": "Body Sans", "purpose": "Lectura general, navegación, listas de planes y preguntas frecuentes." },
+      "label": { "displayName": "Guest Code Mono", "purpose": "Códigos nominales como ?id=LOR01." }
+    },
+    "shadows": [
+      { "name": "phone-hero", "value": "0 32px 68px rgba(36, 27, 23, 0.2), 0 6px 14px rgba(36, 27, 23, 0.08)", "purpose": "Profundidad suave bajo el smartphone protagonista del hero." },
+      { "name": "card-resting", "value": "0 14px 34px rgba(36, 27, 23, 0.07)", "purpose": "Elevación sutil para capturas reales y tarjetas al interactuar." },
+      { "name": "float-chip", "value": "0 12px 28px rgba(36, 27, 23, 0.11)", "purpose": "Tarjetas flotantes de prueba junto al smartphone." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Transición suave en botones, tarjetas y smartphone." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1020px" },
+      { "name": "mobile", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Terracotta Primary Button",
+      "kind": "button",
+      "refersTo": "button-terracotta",
+      "description": "Botón de acción principal en hero, demo y cierre.",
+      "html": "<a class=\"ds-btn-terracotta\" href=\"#\">Ver demo real</a>",
+      "css": ".ds-btn-terracotta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:4px;border:1px solid #a65236;background:#a65236;color:#fff;font-family:Manrope,system-ui,sans-serif;font-size:.92rem;font-weight:600;text-decoration:none;box-shadow:0 10px 22px rgba(26,18,15,.2);transition:background-color .22s cubic-bezier(.16,1,.3,1),transform .22s}.ds-btn-terracotta:hover{background:#8b4128;transform:translateY(-2px)}.ds-btn-terracotta:focus-visible{outline:2px solid #a65236;outline-offset:3px}"
+    },
+    {
+      "name": "Espresso Header Button",
+      "kind": "button",
+      "refersTo": "button-espresso",
+      "description": "Botón oscuro de cabecera para cotizar por WhatsApp.",
+      "html": "<a class=\"ds-btn-espresso\" href=\"#\">Cotizar por WhatsApp</a>",
+      "css": ".ds-btn-espresso{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:4px;border:1px solid #241b17;background:#241b17;color:#f9f4ec;font-family:Manrope,system-ui,sans-serif;font-size:.92rem;font-weight:600;text-decoration:none;transition:background-color .22s,transform .22s}.ds-btn-espresso:hover{background:#362923;transform:translateY(-2px)}.ds-btn-espresso:focus-visible{outline:2px solid #a65236;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Espresso Button",
+      "kind": "button",
+      "refersTo": "button-outline-espresso",
+      "description": "Acción secundaria sobre lienzos marfil.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Cotizar por WhatsApp</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:4px;border:1px solid rgba(36,27,23,.28);background:transparent;color:#241b17;font-family:Manrope,system-ui,sans-serif;font-size:.92rem;font-weight:600;text-decoration:none;transition:border-color .22s,background-color .22s}.ds-btn-outline:hover{border-color:#241b17;background:rgba(36,27,23,.05)}.ds-btn-outline:focus-visible{outline:2px solid #a65236;outline-offset:3px}"
+    },
+    {
+      "name": "Celebration Category Card",
+      "kind": "card",
+      "refersTo": "event-card",
+      "description": "Tarjeta editorial para cada tipo de evento con ícono SVG alineado al título.",
+      "html": "<div class=\"ds-event\"><h3>Bodas</h3><p>Apertura 3D, historia, mapas, dress code y Yape QR.</p></div>",
+      "css": ".ds-event{background:#fffdfa;border:1px solid #e5dcd0;border-radius:10px;padding:22px;display:grid;gap:8px}.ds-event h3{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:500;color:#241b17}.ds-event p{margin:0;font-family:Manrope,sans-serif;font-size:.92rem;color:#5c514b}"
+    },
+    {
+      "name": "Demo View Tab",
+      "kind": "nav",
+      "description": "Selector accesible para alternar entre las capturas reales del sistema.",
+      "html": "<button class=\"ds-tab\" type=\"button\">1. Apertura 3D e invitación móvil</button>",
+      "css": ".ds-tab{min-height:46px;padding:10px 20px;border-radius:4px;border:1px solid #241b17;background:#241b17;color:#f9f4ec;font-family:Manrope,sans-serif;font-size:.92rem;font-weight:600;cursor:pointer}.ds-tab:focus-visible{outline:2px solid #a65236;outline-offset:3px}"
+    },
+    {
+      "name": "Pricing Plan Card",
+      "kind": "card",
+      "refersTo": "plan-card",
+      "description": "Tarjeta de paquete comercial en soles sobre blanco cálido.",
+      "html": "<div class=\"ds-plan\"><small>Paquete 02</small><h3>Plan Completa</h3><strong>S/ 179</strong></div>",
+      "css": ".ds-plan{background:#fffdfa;border:1.5px solid #a65236;border-radius:10px;padding:24px;display:grid;gap:6px;box-shadow:0 20px 44px rgba(36,27,23,.11)}.ds-plan small{font-family:Manrope,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8b6520}.ds-plan h3{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;color:#241b17}.ds-plan strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;color:#241b17}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Papelería Editorial Luminosa",
+    "overview": "El sistema visual de Danilore Invitaciones combina la calidez táctil de la papelería fina de celebraciones —lienzos en marfil luminoso, arena cálida y rubor suave— con una tipografía editorial de serif amplia con cursivas expresivas y dos bandas de contraste en espresso profundo para destacar capacidades clave y el cierre comercial.\n\nEn lugar de abrumar al comprador desde el primer segundo con tablas administrativas oscuras, la jerarquía prioriza primero la emoción y belleza del producto real en celular, seguido por los tipos de celebración, las capturas reales de la invitación y el panel `Control de Invitados`, y finalmente planes claros en soles rumbo a WhatsApp.",
+    "keyCharacteristics": [
+      "Lienzo dominante luminoso (`#faf7f2`) con alternancia suave hacia arena (`#f2ece3`) y rubor (`#f6ece6`).",
+      "Contraste controlado en espresso profundo (`#241b17` / `#1a120f`) reservado para la grilla arquitectónica de funciones y el cierre.",
+      "Tipografía editorial expresiva con `Cormorant Garamond` en cursiva para énfasis, `Manrope` con piso mínimo de `12px` en UI y `JetBrains Mono` acotado a códigos `?id=`.",
+      "Cero rótulos sobre titulares, cero emojis y cero marcos del navegador dentro de las capturas."
+    ],
+    "rules": [
+      {
+        "name": "The Luminous Canvas Rule",
+        "body": "El primer pantallazo, el catálogo de celebraciones, la vitrina real y los planes de precio viven sobre marfil y blanco cálido; los fondos espresso oscuros se reservan únicamente para contraste puntual.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Scale Rule",
+        "body": "Ninguna etiqueta funcional baja de `12px` (`0.75rem`) y todos los pares texto/fondo mantienen contraste WCAG AA (`>= 4.5:1`).",
+        "section": "colors"
+      },
+      {
+        "name": "The True Hierarchy Rule",
+        "body": "El `<h1>` principal supera en tamaño a todo subtítulo o cifra posterior (`44px–70.4px` frente a `32px–49.6px` en `<h2>`).",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Warm Shadow Rule",
+        "body": "Todas las sombras usan base espresso cálida con amplio desenfoque y sin bordes sólidos duros.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do mantener contraste WCAG AA (`>= 4.5:1`) en todos los textos, botones y etiquetas sobre marfil y espresso.",
+      "Do conservar alturas táctiles mínimas de `44px` y tipografía funcional `>= 12px` (`15–16px` en lectura).",
+      "Do presentar capturas limpias del producto real sin barras ni extensiones del navegador.",
+      "Do alinear el orden de enlaces del menú con el orden real de las secciones de la página."
+    ],
+    "donts": [
+      "Don't colocar tablas administrativas ni simuladores complejos en el hero de bienvenida.",
+      "Don't usar textos decorativos sobre titulares, emojis ni íconos cuadrados apilados sobre subtítulos.",
+      "Don't usar tonos dorados claros con bajo contraste (`< 3:1`) sobre fondos marfil o crema.",
+      "Don't inventar demos de otros eventos, testimonios ni redes sociales no confirmadas."
+    ]
+  }
+}

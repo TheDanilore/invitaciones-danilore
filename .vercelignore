@@ -1,0 +1,7 @@
+# Excluir documentación y metadatos del despliegue público en Vercel
+PRODUCT.md
+DESIGN.md
+README.md
+.gitignore
+.git/
+.impeccable/

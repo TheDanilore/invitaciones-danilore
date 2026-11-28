@@ -1,0 +1,33 @@
+# Vercel & entornos
+.vercel/
+.env
+.env*.local
+
+# Dependencias (si se agregan herramientas locales)
+node_modules/
+
+# Sistema operativo (Windows / macOS)
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs y temporales
+*.log
+*.tmp
+npm-debug.log*
+pnpm-debug.log*
+
+# Archivos temporales y locales de Impeccable
+.impeccable/config.local.json
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/critique/*.md
+!.impeccable/critique/ignore.md
